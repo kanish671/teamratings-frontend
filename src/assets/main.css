@@ -1,0 +1,28 @@
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Mozilla Text', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Mozilla Text';
+  src:
+    url('moz-text-v1-latin-regular.woff2') format('woff2'),
+    url('moz-text-v1-latin-regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Mozilla Text';
+  src:
+    url('moz-text-v1-latin-700.woff2') format('woff2'),
+    url('moz-text-v1-latin-700.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
